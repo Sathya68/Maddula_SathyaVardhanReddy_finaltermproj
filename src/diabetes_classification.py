@@ -201,7 +201,7 @@ class DiabetesClassifier:
 
 def generate_plots(df, results_df, classifier):
     """Generate and save multiple visualization plots"""
-    print("\n📊 Generating plots...")
+    print("\n Generating plots...")
     
     # Set style for all plots
     plt.style.use('default')
@@ -293,7 +293,7 @@ def generate_plots(df, results_df, classifier):
 
 def save_detailed_results(results_df, classifier, X, y):
     """Save detailed results in the required format"""
-    print("\n💾 Saving detailed results...")
+    print("\n Saving detailed results...")
     
     # Convert to DataFrame
     results_df = pd.DataFrame(classifier.results)
@@ -370,13 +370,13 @@ def main():
     # Step 2: Load and preprocess data
     df = load_data()
     if df is None:
-        print("❌ Cannot proceed without data. Please check the file location.")
+        print(" Cannot proceed without data. Please check the file location.")
         return
     
     X, y = preprocess_data(df)
     
     # Display basic dataset info in terminal
-    print(f"\n📋 Dataset Information:")
+    print(f"\n Dataset Information:")
     print(f"Shape: {df.shape}")
     print(f"Features: {list(X.columns)}")
     print(f"Target variable: Outcome")
@@ -400,16 +400,16 @@ def main():
     
     # Final summary
     print("\n" + "=" * 60)
-    print("🎉 ANALYSIS COMPLETED SUCCESSFULLY!")
+    print(" ANALYSIS COMPLETED SUCCESSFULLY!")
     print("=" * 60)
-    print("📁 OUTPUT ORGANIZATION:")
-    print("\n📊 PLOTS (in outputs/plots/):")
+    print(" OUTPUT ORGANIZATION:")
+    print("\n PLOTS (in outputs/plots/):")
     plots = ['outcome_distribution.png', 'correlation_heatmap.png', 
              'roc_curves.png', 'performance_comparison.png']
     for plot in plots:
         print(f"  • {plot}")
     
-    print("\n📋 RESULTS (in outputs/results/):")
+    print("\n RESULTS (in outputs/results/):")
     results_files = [
         'detailed_fold_results.csv', 'report_ready_results.csv', 'summary_results.csv',
         'random_forest_model.pkl', 'svm_model.pkl', 'lstm_model.h5'
@@ -417,12 +417,12 @@ def main():
     for result_file in results_files:
         print(f"  • {result_file}")
     
-    print("\n🤖 ALGORITHMS IMPLEMENTED:")
+    print("\n ALGORITHMS IMPLEMENTED:")
     print("  • Random Forest (Mandatory)")
     print("  • SVM (Traditional ML)")
     print("  • LSTM (Deep Learning)")
     
-    print(f"\n📊 EVALUATION METHOD: 10-Fold Stratified Cross-Validation")
+    print(f"\n EVALUATION METHOD: 10-Fold Stratified Cross-Validation")
     print("=" * 60)
 
 if __name__ == "__main__":
